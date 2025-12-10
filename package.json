@@ -1,4 +1,12 @@
 {
+  "name": "evidencia-backend",
+  "version": "1.0.0",
+  "engines": {
+    "node": "14.x || 16.x || 18.x"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
   "dependencies": {
     "express": "^5.2.1",
     "mysql2": "^3.15.3"
